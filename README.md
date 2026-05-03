@@ -1,5 +1,6 @@
-# Jarvis AI Assistant - Full Stack AI Agent 🤖
-
+<div align="center">
+<h1>Jarvis AI Assistant - Full Stack AI Agent 🤖</h1> 
+</div>
 Jarvis holo ekta advanced AI assistant ja voice ebong text command er madhume file ebong folder read korte pare, segulo analyze kore answer dite pare ebong automatic note toiri kore dey. 
 
 ## 🚀 Features
